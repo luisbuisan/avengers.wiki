@@ -1,5 +1,5 @@
 ## Home
-[Home](Inicio)
+1. [Home](Inicio)
 
 ## Body
 
