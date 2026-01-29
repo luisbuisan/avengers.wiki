@@ -1,5 +1,8 @@
-# Home
-[Home](Home)
+## Home
+[Home](Inicio)
+
 ## Body
 
+
 ### About
+[Contact](Contacto)
